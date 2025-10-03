@@ -1,0 +1,253 @@
+</body>
+</html>;
+<script type="text/javascript">
+    atOptions = {
+        'key' : '3bdd0b9d4e41f0b171031ab7459a46b1',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+    }
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/3bdd0b9d4e41f0b171031ab7459a46b1/invoke.js"></script>
+
+<DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>शुभ दीपावली की हार्दिक शुभकामनाएँ!</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Tiro Devanagari Hindi', serif;
+            background-color: #0c002b;
+            color: #ffffff;
+            overflow: hidden;
+        }
+
+        #fireworks-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .card {
+            background: linear-gradient(145deg, #4a0e0e, #2b001a);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 0 40px rgba(255, 215, 0, 0.7);
+            border: 3px solid #FFD700;
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInCard 1.5s forwards 0.5s;
+        }
+
+        @keyframes fadeInCard {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        #greetingMessage {
+            font-size: 2.2em;
+            font-weight: bold;
+            color: #FFD700;
+            margin-bottom: 20px;
+            line-height: 1.4;
+            animation: textGlow 1.5s infinite alternate, fadeInDown 1.5s;
+        }
+
+        @keyframes textGlow {
+            from { text-shadow: 0 0 10px #fff, 0 0 20px #FFD700, 0 0 30px #FF9933; }
+            to { text-shadow: 0 0 20px #fff, 0 0 30px #FFD700, 0 0 40px #FF9933; }
+        }
+        
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        #diwaliImage {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            border: 3px solid #FFC107;
+            box-shadow: 0 0 20px rgba(255, 193, 7, 0.5);
+        }
+
+        .wishing-form p {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            color: #f1f1f1;
+        }
+
+        #nameInput {
+            width: 80%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 2px solid #FFD700;
+            font-size: 1.1em;
+            text-align: center;
+            background-color: rgba(0, 0, 0, 0.4);
+            color: white;
+            font-family: 'Tiro Devanagari Hindi', serif;
+        }
+        
+        #nameInput::placeholder { color: #ccc; }
+
+        /* --- WhatsApp बटन के लिए नया स्टाइल --- */
+        #whatsapp-share-btn {
+            background: linear-gradient(45deg, #25D366, #128C7E); /* WhatsApp के हरे रंग */
+            color: #fff;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px; /* गोल बटन */
+            font-size: 1.2em;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+            font-family: 'Tiro Devanagari Hindi', serif;
+            display: inline-flex; /* लोगो और टेक्स्ट को एक लाइन में रखने के लिए */
+            align-items: center;
+            justify-content: center;
+            gap: 10px; /* लोगो और टेक्स्ट के बीच स्पेस */
+        }
+
+        #whatsapp-share-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #25D366;
+        }
+        
+        #whatsapp-share-btn svg {
+            width: 28px;
+            height: 28px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div id="fireworks-container"></div>
+
+    <div class="container">
+        <div class="card">
+            <h1 id="greetingMessage">शुभ दीपावली!</h1>
+            
+            <img id="diwaliImage" src="https://i.ibb.co/6Pdp8H7/diwali-wishes-image.jpg" alt="Happy Diwali">
+            
+            <div class="wishing-form">
+                <p>अपनी शुभकामना भेजने के लिए नीचे अपना नाम लिखें:</p>
+                <input type="text" id="nameInput" placeholder="अपना नाम यहाँ लिखें">
+                <br>
+                <!-- === नया WhatsApp शेयर बटन === -->
+                <button id="whatsapp-share-btn" onclick="generateAndShareOnWhatsApp()">
+                    <!-- WhatsApp का SVG लोगो -->
+                    <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.35 3.45 16.86L2.05 22L7.3 20.58C8.75 21.39 10.36 21.82 12.04 21.82C17.5 21.82 21.95 17.37 21.95 11.91C21.95 6.45 17.5 2 12.04 2ZM17.99 15.4C17.74 15.93 16.76 16.48 16.27 16.53C15.78 16.58 15.11 16.59 14.51 16.39C13.91 16.19 12.92 15.84 11.76 14.74C10.21 13.25 9.22 11.53 9.02 11.23C8.82 10.93 8.68 10.74 8.68 10.46C8.68 10.18 8.82 9.97 9.01 9.78C9.18 9.61 9.4 9.45 9.59 9.27C9.74 9.13 9.81 9.02 9.9 8.87C10.01 8.72 9.96 8.54 9.89 8.42C9.83 8.29 9.34 7.07 9.12 6.54C8.9 6.01 8.68 6.1 8.53 6.09C8.38 6.09 8.16 6.09 7.94 6.09C7.72 6.09 7.42 6.16 7.17 6.41C6.92 6.66 6.25 7.28 6.25 8.53C6.25 9.78 7.19 10.97 7.34 11.17C7.49 11.37 9.37 14.28 12.22 15.53C12.87 15.82 13.38 15.98 13.79 16.08C14.47 16.24 15.08 16.19 15.54 15.94C16.08 15.65 17.02 15.02 17.29 14.29C17.56 13.56 17.56 12.99 17.44 12.84C17.32 12.69 17.15 12.6 16.9 12.5C16.65 12.4 15.98 12.08 15.73 11.98C15.48 11.88 15.31 11.83 15.13 12.08C14.96 12.33 14.51 12.86 14.36 13.06C14.21 13.26 14.06 13.31 13.81 13.21C13.56 13.11 12.69 12.81 11.64 11.89C10.82 11.19 10.25 10.33 10.08 10.03C9.91 9.73 10.06 9.56 10.23 9.4C10.39 9.24 10.58 9.01 10.78 8.81C10.96 8.63 11.06 8.48 11.18 8.28C11.3 8.08 11.23 7.87 11.16 7.72C11.08 7.57 10.41 6.05 10.16 5.52C9.92 5.01 9.68 4.96 9.53 4.96H9.36Z"/></svg>
+                    <span>WhatsApp पर भेजें</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fireworks.js लाइब्रेरी -->
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.2/dist/index.umd.js"></script>
+
+    <script>
+        // --- JavaScript का लॉजिक ---
+
+        // 1. पटाखे शुरू करना (अब ज़्यादा इफ़ेक्ट के साथ)
+        const fireworksContainer = document.getElementById('fireworks-container');
+        const fireworks = new Fireworks.default(fireworksContainer, {
+            // === सेटिंग्स को बदला गया है ===
+            rocketsPoint: { min: 0, max: 100 }, // पूरी स्क्रीन से रॉकेट लॉन्च होंगे
+            hue: { min: 0, max: 360 },
+            delay: { min: 15, max: 30 },     // देरी को कम किया गया ताकि पटाखे जल्दी-जल्दी चलें
+            brightness: { min: 50, max: 80 },
+            decay: { min: 0.01, max: 0.02 },
+            intensity: 15,                  // तीव्रता को 3 गुना बढ़ाया गया (5 से 15)
+            explosion: 8,                   // धमाके को बड़ा किया गया
+            sound: { enabled: true, files: ['https://fireworks.js.org/sounds/explosion0.mp3', 'https://fireworks.js.org/sounds/explosion1.mp3', 'https://fireworks.js.org/sounds/explosion2.mp3'], volume: { min: 4, max: 8 } }
+        });
+        fireworks.start();
+
+        // 2. पेज लोड होने पर शुभकामना दिखाना
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const senderName = urlParams.get('name');
+            const greetingMessage = document.getElementById('greetingMessage');
+
+            if (senderName) {
+                const decodedName = decodeURIComponent(senderName.replace(/\+/g, ' '));
+                greetingMessage.innerHTML = `<span style="font-size: 0.8em; display: block;">${decodedName} की तरफ से</span>शुभ दीपावली की हार्दिक शुभकामनाएँ!`;
+            } else {
+                greetingMessage.textContent = "शुभ दीपावली!";
+            }
+        };
+
+        // 3. WhatsApp पर शेयर करने का नया फंक्शन
+        function generateAndShareOnWhatsApp() {
+            const nameInput = document.getElementById('nameInput');
+            const name = nameInput.value.trim();
+
+            if (name === "") {
+                alert("कृपया अपना नाम लिखें!");
+                return;
+            }
+
+            // शुभकामना का लिंक बनाना
+            const baseUrl = window.location.origin + window.location.pathname;
+            const encodedName = encodeURIComponent(name);
+            const newLink = `${baseUrl}?name=${encodedName}`;
+
+            // WhatsApp के लिए संदेश तैयार करना
+            const message = `${name} आपको दीपावली की शुभकामना भेज रहे हैं! 🎇🪔✨\n\nइस विशेष शुभकामना को देखने के लिए नीचे दिए लिंक पर क्लिक करें:\n👇👇👇\n${newLink}`;
+            
+            // संदेश को URL के लिए एन्कोड करना
+            const encodedMessage = encodeURIComponent(message);
+            
+            // WhatsApp का शेयर लिंक बनाना
+            const whatsappUrl = `https://wa.me/?text=${encodedMessage}`;
+
+            // नए टैब में WhatsApp लिंक खोलना
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+
+</body>
+</html>;
+<script type="text/javascript">
+    atOptions = {
+        'key' : '3bdd0b9d4e41f0b171031ab7459a46b1',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+    };
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/3bdd0b9d4e41f0b171031ab7459a46b1/invoke.js"></script>
